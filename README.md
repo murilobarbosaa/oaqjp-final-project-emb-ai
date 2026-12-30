@@ -1,1 +1,1 @@
-# Emotion Detector: Final Project
+# Final project
